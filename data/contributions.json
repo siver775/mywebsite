@@ -1,22 +1,22 @@
 {
   "username": "siver775",
-  "generated_at": "2026-11-29T05:31:32Z",
+  "generated_at": "2026-11-30T06:04:03Z",
   "range": {
     "start": "2025-11-30",
+    "end": "2026-11-30"
+  },
+  "total_contributions": 288,
+  "active_days": 186,
+  "avg_per_active_day": 1.5,
+  "current_streak": {
+    "length": 88,
+    "start": "2026-09-03",
     "end": "2026-11-29"
   },
-  "total_contributions": 287,
-  "active_days": 185,
-  "avg_per_active_day": 1.6,
-  "current_streak": {
-    "length": 87,
-    "start": "2026-09-03",
-    "end": "2026-11-28"
-  },
   "longest_streak": {
-    "length": 87,
+    "length": 88,
     "start": "2026-09-03",
-    "end": "2026-11-28"
+    "end": "2026-11-29"
   },
   "best_day": {
     "date": "2026-06-17",
@@ -73,7 +73,7 @@
     },
     {
       "month": "2026-11",
-      "total": 28
+      "total": 29
     }
   ],
   "days": [
@@ -1535,6 +1535,10 @@
     },
     {
       "date": "2026-11-29",
+      "count": 1
+    },
+    {
+      "date": "2026-11-30",
       "count": 0
     }
   ]
